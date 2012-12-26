@@ -1,0 +1,1 @@
+![Basic Class Diagram](https://github.com/pajikos/ssc/blob/master/class_diagrams/base.png)
