@@ -1,0 +1,3 @@
+The Selenium Screenshot Comparator could compare any of two web pages in different browsers and capture their differences not only graphically, but also numerically. Library uses public available tools for its functionality (Selenium, Imagemagick). 
+
+The contribution of this library is in a solution that, as the only one from similar tools available on the market, tries to automate the testing process compatibility of appearance of web applications.
